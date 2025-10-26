@@ -84,9 +84,9 @@ export const LandingPage = (): JSX.Element => {
   return (
     <div className="w-full min-h-screen flex">
       <div className="min-h-screen w-full flex flex-col items-center justify-end bg-[url(/figmaAssets/image.png)] bg-cover bg-center">
-        <section className="w-[1100px] h-[387px] relative mb-[15px]">
+        <section className="mr-[50px] w-[924px] h-[387px] relative mb-[15px]">
           <img
-            className="absolute right-px bottom-0.5 w-full h-[382px] rounded-[33px_12px_19px_16px] object-cover"
+            className="absolute right-px bottom-0.5 w-[923px] h-[382px] rounded-[33px_12px_19px_16px] object-cover"
             alt="Background"
             src="/figmaAssets/background-1.png"
           />
@@ -166,9 +166,9 @@ export const LandingPage = (): JSX.Element => {
           </div>
         </section>
 
-        <section className="w-[1100px] h-[395px] relative">
+        <section className="mr-[46px] w-[931px] h-[395px] relative">
           <img
-            className="absolute right-[5px] bottom-px w-full h-[394px] rounded-[25px_10px_6px_0px] object-cover"
+            className="absolute right-[5px] bottom-px w-[923px] h-[394px] rounded-[25px_10px_6px_0px] object-cover"
             alt="Background"
             src="/figmaAssets/background.png"
           />
@@ -227,8 +227,8 @@ export const LandingPage = (): JSX.Element => {
           </div>
         </section>
 
-        <section className="w-[1100px] h-[166px] relative mb-[23px]">
-          <Card className="absolute right-0 bottom-px w-full h-[166px] bg-[#fdfefd] rounded-[3px_0px_9px_15px] border border-solid border-[#d7e1eb]">
+        <section className="mr-[50px] w-[924px] h-[166px] relative mb-[23px]">
+          <Card className="absolute right-0 bottom-px w-[927px] h-[166px] bg-[#fdfefd] rounded-[3px_0px_9px_15px] border border-solid border-[#d7e1eb]">
             <CardContent className="p-0 flex flex-col items-center justify-center h-full">
               <p className="w-[462px] h-6 flex items-center justify-center [font-family:'Inter',Helvetica] font-normal text-[#808080] text-[16.9px] tracking-[0] leading-[normal] mb-6">
                 Be the first to experience /the future of English flucency.
