@@ -83,7 +83,7 @@ const benefitCards = [
 export const LandingPage = (): JSX.Element => {
   return (
     <div className="w-full min-h-screen flex bg-gradient-to-b from-[#e8f2f9] to-[#d4e8f5]">
-      <div className="min-h-screen w-full flex flex-col items-center justify-center gap-4 py-8 scale-[1.5]">
+      <div className="min-h-screen w-full flex flex-col items-center justify-center gap-4 py-8 scale-[1.5] pl-32">
         <section className="mr-[50px] w-[924px] h-[387px] relative mb-[15px]">
           <img
             className="absolute right-px bottom-0.5 w-[923px] h-[382px] rounded-[33px_12px_19px_16px] object-cover"
