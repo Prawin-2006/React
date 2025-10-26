@@ -82,8 +82,8 @@ const benefitCards = [
 
 export const LandingPage = (): JSX.Element => {
   return (
-    <div className="w-full min-w-[1024px] min-h-[1024px] flex justify-center">
-      <div className="h-[1024px] w-[1024px] flex flex-col items-end justify-end bg-[url(/figmaAssets/image.png)] bg-cover bg-[50%_50%]">
+    <div className="w-full min-h-screen flex">
+      <div className="min-h-screen w-full flex flex-col items-center justify-end bg-[url(/figmaAssets/image.png)] bg-cover bg-center">
         <section className="mr-[50px] w-[924px] h-[387px] relative mb-[15px]">
           <img
             className="absolute right-px bottom-0.5 w-[923px] h-[382px] rounded-[33px_12px_19px_16px] object-cover"
